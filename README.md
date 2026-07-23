@@ -1,6 +1,6 @@
 # Online Book Store – Requirement Analysis
 
-This is my requirement analysis assignment for the QA Internship (Manual Testing track) at FAST NUCES. The task was to take the Online Book Store project brief and turn it into proper QA documentation that a developer or tester could actually work from — functional requirements, non-functional requirements, user stories, and acceptance criteria written in Gherkin, plus a basic sprint plan.
+This is my requirement analysis assignment for the QA Internship (Manual Testing track). The task was to take the Online Book Store project brief and turn it into proper QA documentation that a developer or tester could actually work from — functional requirements, non-functional requirements, user stories, and acceptance criteria written in Gherkin, plus a basic sprint plan.
 
 ## About the project
 
