@@ -30,4 +30,3 @@ It's a normal Word file. Open it in Microsoft Word, LibreOffice Writer, or uploa
 
 Azhan Shoaib
 BS Computer Science, FAST NUCES 
-QA Internship – Manual Testing
