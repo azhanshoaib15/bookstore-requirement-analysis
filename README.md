@@ -29,5 +29,5 @@ It's a normal Word file. Open it in Microsoft Word, LibreOffice Writer, or uploa
 ## Author
 
 Azhan Shoaib
-BS Computer Science, FAST NUCES 
+BS Computer Science, FAST NUCES \n
 QA Internship – Manual Testing
